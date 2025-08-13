@@ -1,4 +1,4 @@
-# Library Management System – OOP in Java
+# Library Management System – Second Semester Project (OOP in Java)
 
 ![Library](https://img.shields.io/badge/Project-Library%20Management%20System-blue)
 ![Language](https://img.shields.io/badge/Language-Java-orange)
@@ -7,9 +7,9 @@
 ---
 
 ## Description
-This project is a **Library Management System** developed in **Java** using **Object-Oriented Programming (OOP) concepts**. It automates the management of books and library members, tracks borrowed and returned books, and maintains due dates. This system reduces manual effort, ensures accuracy, and improves the overall efficiency of library operations.
+This project is a **Library Management System** developed in Java using **Object-Oriented Programming (OOP)** concepts. It was created as part of my **second semester coursework** to gain practical experience in applying OOP principles such as **classes, objects, inheritance, encapsulation, and polymorphism** to a real-world problem.
 
-The project was created as a **second-semester coursework** to strengthen my understanding of OOP principles such as **classes, objects, inheritance, encapsulation, and polymorphism**, while applying them to a real-world scenario.
+The system is designed to help librarians efficiently manage all activities of a library. It automates the process of maintaining records of books, tracking borrowed books, and managing due dates. By digitizing the library operations, it reduces manual effort and improves accuracy and efficiency in handling library resources.
 
 ---
 
